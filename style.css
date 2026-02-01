@@ -1,0 +1,1292 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+  color: var(--text-color);
+  font-family: "Montserrat", sans-serif;
+}
+
+:root {
+  --bg-color: #1f242d;
+  --second-bg-color: #323946;
+  --text-color: #fff;
+  --main-color: #0ef;
+}
+
+body {
+  font-family: sans-serif;
+  overflow-x: hidden;
+  background-color: var(--bg-color);
+  color: #fff;
+}
+
+.HomePage {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 0 10%;
+  overflow: hidden;
+}
+
+/* Keyframes */
+@keyframes slideInFromTop {
+  0% {
+    transform: translateY(-100vh);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+@keyframes slideDown {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+@keyframes slideInFromRight {
+  0% {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+@keyframes slideInFromLeft {
+  0% {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+@keyframes slideInShortLeft {
+  0% {
+    transform: translateX(-50px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+@keyframes slideInFromBottom {
+  0% {
+    transform: translateY(100vh);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+@keyframes zoomIn {
+  0% {
+    transform: scale(0);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+@keyframes morph {
+  0% {
+    border-radius: 5px;
+    box-shadow: 0 0 0 transparent;
+  }
+  100% {
+    border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+    box-shadow: 0 0 10px;
+  }
+}
+@keyframes waterWave {
+  0% {
+    border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+    box-shadow: 0 0 10px var(--main-color);
+  }
+  50% {
+    border-radius: 70% 30% 30% 70% / 70% 70% 30% 30%;
+    box-shadow:
+      0 0 20px var(--main-color),
+      0 0 40px var(--main-color);
+  }
+  100% {
+    border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+    box-shadow: 0 0 10px var(--main-color);
+  }
+}
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+@keyframes slideOutToLeft {
+  0% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+}
+@keyframes slideOutToTop {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-100vh);
+    opacity: 0;
+  }
+}
+@keyframes slideOutToRight {
+  0% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+}
+@keyframes slideOutToBottom {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(100vh);
+    opacity: 0;
+  }
+}
+@keyframes zoomOut {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(0);
+    opacity: 0;
+  }
+}
+@keyframes typing {
+  0% {
+    width: 0;
+  }
+  40% {
+    width: 100%;
+  }
+  60% {
+    width: 100%;
+  }
+  100% {
+    width: 0;
+  }
+}
+@keyframes wipeOutRightToLeft {
+  to {
+    width: 0;
+    padding: 0;
+  }
+}
+@keyframes wipeInLeftToRight {
+  from {
+    width: 0;
+    padding: 0;
+  }
+}
+@keyframes slideOutShortLeft {
+  0% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(-50px);
+    opacity: 0;
+  }
+}
+@keyframes slideOutNav {
+  0% {
+    transform: translateY(-50%) translateX(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-50%) translateX(-100px);
+    opacity: 0;
+  }
+}
+@keyframes slideUpNav {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-100%);
+  }
+}
+@keyframes spinZoom {
+  0% {
+    transform: scale(0) rotate(-345deg);
+  }
+  100% {
+    transform: scale(1) rotate(15deg);
+  }
+}
+@keyframes spinZoomOut {
+  0% {
+    transform: scale(1) rotate(15deg);
+  }
+  100% {
+    transform: scale(0) rotate(-345deg);
+  }
+}
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+@keyframes slideOutNavBottomRight {
+  0% {
+    left: 50%;
+  }
+  100% {
+    left: 110%;
+  }
+}
+@keyframes slideInNavBottom {
+  0% {
+    left: -10%;
+  }
+  100% {
+    left: 50%;
+  }
+}
+@keyframes fadeOut {
+  0% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+/* Exiting States */
+.HomePage.exiting .myImage {
+  animation: slideOutToLeft 1s ease-in forwards;
+}
+.HomePage.exiting .myIntro h1:first-child {
+  animation: slideOutToTop 1s ease-in forwards;
+}
+.HomePage.exiting .myIntro h1:nth-child(2) {
+  animation: slideOutToRight 1s ease-in forwards;
+}
+.HomePage.exiting .myIntro h2 {
+  animation: wipeOutRightToLeft 1s ease-in forwards;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.HomePage.exiting .myIntro p {
+  animation: slideOutToBottom 1s ease-in forwards;
+}
+.HomePage.exiting .homeIcon a,
+.HomePage.exiting .home-button {
+  animation: zoomOut 0.5s ease-in forwards;
+  animation-delay: 0s;
+}
+.aboutMe.exiting .aboutMeImage {
+  animation: slideOutToLeft 1s ease-in forwards;
+}
+.aboutMe.exiting .whoAmI h1 {
+  animation: zoomOut 1s ease-in forwards;
+}
+.aboutMe.exiting .whoAmI > p {
+  animation: slideOutShortLeft 1s ease-in forwards;
+}
+.aboutMe.exiting .whoAmI h3 {
+  animation: slideOutToBottom 1s ease-in forwards;
+}
+.aboutMe.exiting .whoAmI .mySkills:nth-of-type(1) .mySkillsImage {
+  animation: zoomOut 1s ease-in forwards;
+}
+.aboutMe.exiting .whoAmI .mySkills:nth-of-type(2) .mySkillsImage {
+  animation: slideOutToBottom 1s ease-in forwards;
+}
+.myProjects.exiting h1 {
+  animation: slideOutToTop 1s ease-in forwards;
+}
+.myProjects.exiting .mini-project-box {
+  animation: zoomOut 1s ease-in forwards;
+  animation-delay: 0s !important;
+}
+.Navigation.exiting {
+  animation: slideOutNav 1s ease-in forwards;
+}
+.Navigation.bottom-nav.exiting {
+  animation: slideOutNavBottomRight 1s ease-in forwards;
+}
+.TopNavigation.exiting {
+  animation: slideUpNav 1s ease-in-out forwards;
+}
+body.exiting .bg-image-left {
+  animation: spinZoomOut 1s ease-in forwards;
+}
+body.exiting .bg-image-right {
+  animation: slideOutToBottom 1s ease-in forwards;
+}
+body.exiting .resume-btn {
+  animation: fadeOut 1s ease-in forwards;
+}
+
+/* Elements */
+.myImage {
+  position: relative;
+  left: 9%;
+  animation: slideInFromLeft 1s ease-out;
+}
+.myImage img {
+  width: 45vw;
+  animation: float 4s ease-in-out infinite;
+}
+
+.myIntro {
+  max-width: 600px;
+}
+
+.myIntro h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.myIntro h2 .spanh2 {
+  display: inline-block;
+  overflow: hidden;
+  white-space: nowrap;
+  animation: typing 5s steps(40, end) infinite;
+  vertical-align: bottom;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--bg-color);
+}
+
+.myIntro h1:first-child {
+  animation: slideInFromTop 1s ease-out;
+}
+.myIntro h1:nth-child(2) {
+  animation: slideInFromRight 1s ease-out;
+}
+.myIntro p {
+  animation: slideInFromBottom 1s ease-out;
+  font-size: 1rem;
+  margin: 20px 0;
+}
+
+.homeIcon a {
+  opacity: 0;
+  display: inline-block;
+  animation: zoomIn 0.5s ease-out forwards;
+  font-size: 1.5rem;
+  color: var(--main-color);
+  text-decoration: none;
+  border-radius: 50%;
+  padding: 10px;
+  width: 40px;
+  text-align: center;
+}
+.homeIcon a:nth-child(1) {
+  animation-delay: 1s;
+}
+.homeIcon a:nth-child(2) {
+  animation-delay: 1.2s;
+}
+.homeIcon a:nth-child(3) {
+  animation-delay: 1.4s;
+}
+.homeIcon a:nth-child(4) {
+  animation-delay: 1.6s;
+}
+
+.home-button {
+  text-decoration: none;
+  color: #fff;
+  padding: 12px 28px;
+  margin-top: 10x;
+  display: inline-block;
+  opacity: 0;
+  background: var(--main-color);
+  border-radius: 5px;
+  font-weight: bold;
+  /* Combined animation logic from original */
+  animation:
+    zoomIn 0.5s ease-out 2s forwards,
+    morph 1s ease-in-out 2.5s forwards,
+    waterWave 3s ease-in-out 3.5s infinite;
+}
+
+/*--------------------
+----- Home Page ------
+---------------------- */
+
+.myIntro {
+  width: 700px;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: 45%;
+  z-index: 20;
+}
+.myIntro h1:nth-child(2) {
+  font-size: 4rem;
+}
+.myIntro h1:nth-child(1) {
+  font-size: 3rem;
+}
+.myIntro h1 span {
+  color: var(--main-color);
+}
+.myIntro h2 {
+  background-color: var(--main-color);
+  color: var(--bg-color);
+  width: 630px;
+  padding: 3px 10px;
+  white-space: nowrap;
+  overflow: hidden;
+  animation: wipeInLeftToRight 1s ease-out forwards;
+}
+
+.myIntro p {
+  text-align: justify;
+  margin: 20px 0;
+}
+.home-button {
+  background-color: var(--bg-color);
+  border: none;
+  border: 1px solid var(--main-color);
+  font-size: 1rem;
+  padding: 1rem;
+  font-weight: bolder;
+  color: var(--text-color);
+  box-shadow: 0 0 10px var(--main-color);
+  cursor: pointer;
+}
+.homeIcon {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.homeIcon div {
+  border: 2px solid var(--main-color);
+  width: 3rem;
+  height: 3rem;
+  border-radius: 100%;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.homeIcon div i {
+  font-size: 1.5rem;
+  color: var(--main-color);
+}
+.myImage {
+  position: absolute;
+  top: 4%;
+  left: 10%;
+  z-index: -1000;
+  width: 100%;
+}
+.overlay {
+  width: 50%;
+  height: 100%;
+  background-image: linear-gradient(
+    to right,
+    transparent,
+    transparent,
+    var(--bg-color)
+  );
+  z-index: 10;
+  position: absolute;
+  left: 5%;
+}
+
+/*--------------------
+----- Navigation -----
+---------------------- */
+
+.Navigation ul {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 1.3rem;
+  width: 20px;
+  background-color: var(--main-color);
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 0 10px var(--main-color);
+}
+.Navigation {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10000;
+  transition: 1.5s ease-in-out;
+  left: 2%;
+}
+.Navigation.bottom-nav {
+  position: fixed;
+  top: auto;
+  bottom: 30px;
+  transform: translateX(-50%);
+  animation: slideInNavBottom 1.5s ease-out forwards;
+}
+.Navigation.bottom-nav ul {
+  flex-direction: row;
+  width: auto;
+  height: auto;
+  gap: 20px;
+}
+.Navigation ul li a i {
+  color: var(--bg-color);
+}
+.dots i {
+  color: var(--bg-color);
+}
+
+.aboutMe {
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+  background-color: var(--second-bg-color);
+}
+.aboutMeImage {
+  width: 47%;
+  animation: slideInFromLeft 1s ease-out;
+}
+.aboutMeImage img {
+  width: 100%;
+  margin-top: -10px;
+}
+.whoAmI {
+  position: absolute;
+  top: 3%;
+  left: 42%;
+  width: 50%;
+}
+.whoAmI h1 {
+  padding: 10px;
+  text-align: center;
+  font-size: 3.5rem;
+  font-weight: 700;
+  border: 3px solid var(--main-color);
+  margin-bottom: 20px;
+}
+.whoAmI p:first-of-type {
+  font-size: 1.29rem;
+  margin-bottom: 10px;
+}
+.whoAmI > p {
+  text-align: justify;
+  opacity: 0;
+  animation: slideInShortLeft 1s ease-out forwards;
+}
+.whoAmI > p:nth-of-type(2) {
+  animation-delay: 0.5s;
+}
+.whoAmI > p:nth-of-type(3) {
+  animation-delay: 1s;
+}
+.whoAmI > p:nth-of-type(4) {
+  animation-delay: 1.5s;
+}
+.whoAmI h3 {
+  background-color: var(--main-color);
+  width: 140px;
+  text-align: center;
+  padding: 5px;
+  color: var(--bg-color);
+  font-weight: 800;
+}
+.whoAmI h3:nth-of-type(1) {
+  opacity: 0;
+  animation: slideInFromBottom 1s ease-out forwards;
+  animation-delay: 1.7s;
+}
+.mySkillsImage img {
+  width: 60px;
+  height: 60px;
+}
+.mySkillsImage {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.progress-bar {
+  position: relative;
+  height: 15px;
+  width: 150px;
+  border: 1px solid var(--main-color);
+  border-radius: 50px;
+  margin-top: -5px;
+}
+.the-progress {
+  position: absolute;
+  width: 80%;
+  height: 100%;
+  background-color: var(--main-color);
+  border-radius: 50px;
+  text-align: right;
+  font-size: 0.7rem;
+  color: var(--bg-color);
+  font-weight: 700;
+}
+.javas {
+  width: 70%;
+}
+.mySkills {
+  display: flex;
+  justify-content: space-around;
+  row-gap: 40px;
+  flex-wrap: wrap;
+}
+.whoAmI .mySkills:nth-of-type(1) .mySkillsImage {
+  opacity: 0;
+  animation: zoomIn 1s ease-out forwards;
+}
+.whoAmI .mySkills:nth-of-type(1) .mySkillsImage:nth-child(1) {
+  animation-delay: 2.5s;
+}
+.whoAmI .mySkills:nth-of-type(1) .mySkillsImage:nth-child(2) {
+  animation-delay: 3s;
+}
+.whoAmI .mySkills:nth-of-type(1) .mySkillsImage:nth-child(3) {
+  animation-delay: 3.3s;
+}
+.whoAmI .mySkills:nth-of-type(1) .mySkillsImage:nth-child(4) {
+  animation-delay: 3.5s;
+}
+.whoAmI .mySkills:nth-of-type(1) .mySkillsImage:nth-child(5) {
+  animation-delay: 3.7s;
+}
+.whoAmI .mySkills:nth-of-type(1) .mySkillsImage:nth-child(6) {
+  animation-delay: 3.9s;
+}
+.whoAmI h3:nth-of-type(2) {
+  opacity: 0;
+  animation: slideInFromBottom 1s ease-out forwards;
+  animation-delay: 4.2s;
+}
+.whoAmI .mySkills:nth-of-type(2) .mySkillsImage {
+  opacity: 0;
+  animation: zoomIn 1s ease-out forwards;
+}
+.whoAmI .mySkills:nth-of-type(2) .mySkillsImage:nth-child(1) {
+  animation-delay: 4.8s;
+}
+.whoAmI .mySkills:nth-of-type(2) .mySkillsImage:nth-child(2) {
+  animation-delay: 5.2s;
+}
+.whoAmI .mySkills:nth-of-type(2) .mySkillsImage:nth-child(3) {
+  animation-delay: 5.5s;
+}
+.mySkillsImage i {
+  font-size: 3rem;
+  color: var(--main-color);
+  width: 60px;
+  text-align: center;
+}
+
+.mySkillsImage div p:nth-of-type(2) {
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: var(--main-color);
+}
+
+.education div p:nth-of-type(1) {
+  font-size: 1rem !important;
+  font-weight: bold;
+}
+
+/*--------------------
+----- Top Navigation Page ------
+---------------------- */
+.TopNavigation {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: transparent;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 25px;
+  height: 180px;
+  z-index: 1000;
+  filter: drop-shadow(0 10px 10px var(--main-color));
+  animation: slideDown 1s ease-in-out forwards;
+}
+.TopNavigation::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--second-bg-color);
+  clip-path: polygon(0 0, 100% 0, 100% 25%, 50% 100%, 0 25%);
+  z-index: -1;
+}
+.TopNavigation ul {
+  display: flex;
+  list-style: none;
+  width: 100%;
+  justify-content: space-evenly;
+}
+.TopNavigation ul li a {
+  color: var(--text-color);
+  font-size: 1.1rem;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.TopNavigation ul li a:hover {
+  color: var(--main-color);
+  text-shadow: 0 0 5px var(--main-color);
+}
+.resume-btn {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 20px 40px;
+  font-size: 1.5rem;
+  background: var(--main-color);
+  color: var(--bg-color);
+  font-weight: bold;
+  z-index: 1001;
+  opacity: 0;
+  animation:
+    fadeIn 20s ease-out forwards,
+    waterWave 3s ease-in-out infinite;
+  border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+}
+.resume-btn::before {
+  content: "";
+  position: absolute;
+  top: calc(180px - 50vh);
+  left: 50%;
+  transform: translateX(-50%);
+  width: 20px;
+  height: 30px;
+  background: var(--main-color);
+  border-radius: 50%;
+  animation: drop 3s infinite ease-in;
+  animation-delay: 3s;
+  opacity: 0;
+}
+.water-drop {
+  position: fixed;
+  width: 15px;
+  height: 15px;
+  background: var(--main-color);
+  border-radius: 50%;
+  z-index: 1002;
+  transform: translate(-50%, -50%);
+  animation: moveDrop 3s linear infinite;
+  box-shadow: 0 0 10px var(--main-color);
+  opacity: 0;
+}
+.water-drop-right {
+  position: fixed;
+  width: 15px;
+  height: 15px;
+  background: var(--main-color);
+  border-radius: 50%;
+  z-index: 1002;
+  transform: translate(-50%, -50%);
+  animation: moveDropRight 3s linear infinite;
+  box-shadow: 0 0 10px var(--main-color);
+}
+@keyframes moveDrop {
+  0% {
+    left: 0;
+    top: 45px;
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    left: 50%;
+    top: 180px;
+    opacity: 0;
+  }
+}
+@keyframes moveDropRight {
+  0% {
+    left: 100%;
+    top: 45px;
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    left: 50%;
+    top: 180px;
+    opacity: 0;
+  }
+}
+@keyframes drop {
+  0% {
+    top: calc(180px - 50vh);
+    opacity: 0;
+    transform: translateX(-50%) scale(0);
+  }
+  10% {
+    top: calc(180px - 50vh);
+    opacity: 1;
+    transform: translateX(-50%) scale(1);
+  }
+  90% {
+    top: -5px;
+    opacity: 1;
+    transform: translateX(-50%) scale(1);
+  }
+  100% {
+    top: -5px;
+    opacity: 0;
+    transform: translateX(-50%) scale(2, 0.1);
+  }
+}
+.bg-image-left {
+  position: fixed;
+  right: 5%;
+  bottom: 0;
+  max-height: calc(100vh - 180px);
+  z-index: -10;
+  transform: rotate(15deg);
+  filter: brightness(0.8);
+  animation: spinZoom 1.5s ease-out forwards;
+}
+.bg-image-right {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  max-height: calc(100vh - 180px);
+  z-index: -10;
+  width: 800px;
+  filter: brightness(0.9);
+  animation: slideInFromBottom 1.5s ease-out forwards;
+}
+.myProjects {
+  width: 100%;
+  min-height: 100vh;
+  height: auto;
+  position: relative;
+  background-color: var(--bg-color);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding-top: 50px;
+  padding-bottom: 100px;
+}
+.myProjects h1 {
+  font-size: 4rem;
+  color: var(--main-color);
+  animation: slideInFromTop 1s ease;
+}
+.mini-projects-section {
+  margin-top: 40px;
+  width: 80%;
+  text-align: center;
+}
+.mini-projects-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  color: var(--text-color);
+}
+.mini-projects-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+.mini-project-box {
+  background-color: var(--second-bg-color);
+  padding: 30px;
+  border-radius: 10px;
+  border: 1px solid var(--main-color);
+  box-shadow: 0 0 10px rgba(0, 239, 255, 0.5);
+  transition: transform 0.3s ease;
+  flex: 1 1 300px;
+  max-width: 400px;
+  opacity: 0;
+  animation: zoomIn 0.5s ease-out forwards;
+}
+.mini-project-box img {
+  width: 100%;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+.contactMe {
+  width: 100%;
+  height: 100vh;
+  background-color: var(--bg-color);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+.contactMe h1 {
+  font-size: 4rem;
+  color: var(--main-color);
+  margin-bottom: 50px;
+  animation: slideInFromTop 1s ease-out;
+  z-index: 10;
+  position: relative;
+}
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  z-index: 10;
+  position: relative;
+}
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 1.5rem;
+  animation: slideInFromBottom 1s ease-out;
+}
+.contact-item:nth-child(1) {
+  animation-delay: 0.2s;
+}
+.contact-item:nth-child(2) {
+  animation-delay: 0.4s;
+}
+.contact-item:nth-child(3) {
+  animation-delay: 0.6s;
+}
+.contact-item:nth-child(4) {
+  animation-delay: 0.8s;
+}
+
+.contact-item i {
+  color: var(--main-color);
+  font-size: 2rem;
+  width: 40px;
+  text-align: center;
+}
+.contactMe.exiting h1 {
+  animation: slideOutToTop 1s ease-in forwards;
+}
+.contactMe.exiting .contact-item {
+  animation: slideOutToBottom 1s ease-in forwards;
+}
+.contactMe.exiting .contact-bg-image {
+  animation: slideOutToLeft 1s ease-in forwards;
+}
+.contactMe.exiting .contact-bg-image-right {
+  animation: slideOutToRight 1s ease-in forwards;
+}
+.mini-project-box:hover {
+  transform: scale(1.05) !important;
+}
+.mini-project-box h3 {
+  color: var(--main-color);
+  margin-bottom: 15px;
+}
+
+/* Animation Delays for Projects */
+.mini-projects-section:nth-of-type(1) .mini-project-box:nth-child(1) {
+  animation-delay: 0.2s;
+}
+
+.mini-projects-section:nth-of-type(2) .mini-project-box:nth-child(1) {
+  animation-delay: 0.4s;
+}
+.mini-projects-section:nth-of-type(2) .mini-project-box:nth-child(2) {
+  animation-delay: 0.6s;
+}
+.mini-projects-section:nth-of-type(2) .mini-project-box:nth-child(3) {
+  animation-delay: 0.8s;
+}
+
+.mini-projects-section:nth-of-type(3) .mini-project-box:nth-child(1) {
+  animation-delay: 1s;
+}
+.mini-projects-section:nth-of-type(3) .mini-project-box:nth-child(2) {
+  animation-delay: 1.2s;
+}
+.mini-projects-section:nth-of-type(3) .mini-project-box:nth-child(3) {
+  animation-delay: 1.4s;
+}
+.mini-projects-section:nth-of-type(3) .mini-project-box:nth-child(4) {
+  animation-delay: 1.6s;
+}
+.mini-projects-section:nth-of-type(3) .mini-project-box:nth-child(5) {
+  animation-delay: 1.8s;
+}
+.mini-projects-section:nth-of-type(3) .mini-project-box:nth-child(6) {
+  animation-delay: 2s;
+}
+.contact-bg-image {
+  position: absolute;
+  left: 100px;
+  bottom: 0;
+  width: 40%;
+  z-index: 0;
+  animation: slideInFromLeft 1s ease-out;
+}
+.contact-bg-image-right {
+  position: absolute;
+  right: 4%;
+  bottom: -180px;
+  width: 60%;
+  z-index: 0;
+  animation: slideInFromRight 1s ease-out;
+}
+
+/* Responsive Design */
+@media (max-width: 991px) {
+  .HomePage {
+    padding: 0 5%;
+    justify-content: center;
+  }
+  .myIntro {
+    width: 90%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+  }
+  .myIntro h1:nth-child(1) {
+    font-size: 2.5rem;
+  }
+  .myIntro h1:nth-child(2) {
+    font-size: 3.5rem;
+  }
+  .myIntro h2 {
+    width: auto;
+    max-width: 100%;
+    display: inline-block;
+    font-size: 1.2rem;
+    white-space: normal;
+  }
+  .myIntro h2 .spanh2 {
+    white-space: normal;
+    animation: none; /* Disable typing animation on small screens if it breaks layout */
+  }
+  .myIntro p {
+    text-align: center;
+  }
+  .homeIcon {
+    justify-content: center;
+  }
+  .myImage {
+    visibility: hidden;
+  }
+  .myImage img {
+    width: 80vw;
+  }
+  .overlay {
+    width: 100%;
+    left: 0;
+    background-image: linear-gradient(to top, var(--bg-color), transparent);
+  }
+  /* About Me Responsive */
+  .aboutMe {
+    height: auto;
+    min-height: 100vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  .aboutMeImage {
+    width: 60%;
+    margin: 40px auto 0;
+  }
+  .whoAmI {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 90%;
+    margin: 30px auto;
+    padding-bottom: 120px;
+  }
+  .whoAmI h3 {
+    margin: 0 auto;
+  }
+  .mySkills {
+    justify-content: center;
+  }
+  /* Resume Page Tablet */
+  .bg-image-right {
+    width: 500px;
+  }
+  .bg-image-left {
+    right: -100px;
+    opacity: 0.5;
+  }
+  /* My Projects Tablet */
+  .myProjects h1 {
+    font-size: 3rem;
+  }
+  .mini-projects-section {
+    width: 95%;
+  }
+  /* Contact Me Tablet */
+  .contactMe h1 {
+    font-size: 3.5rem;
+  }
+  .contact-bg-image {
+    width: 35%;
+  }
+  .contact-bg-image-right {
+    width: 50%;
+  }
+}
+
+@media (max-width: 768px) {
+  .myIntro h1:nth-child(2) {
+    font-size: 2.5rem;
+  }
+  .myIntro p {
+    font-size: 0.9rem;
+  }
+  /* Force Navigation to bottom on mobile */
+  .Navigation {
+    position: fixed;
+    top: auto;
+    bottom: 20px;
+    left: 50% !important; /* Override JS inline styles */
+    transform: translateX(-50%);
+    width: auto;
+    transition: none;
+  }
+  .Navigation ul {
+    flex-direction: row;
+    width: auto;
+    height: auto;
+    gap: 15px;
+    padding: 10px 20px;
+  }
+  .aboutMeImage {
+    width: 90%;
+  }
+  .whoAmI h1 {
+    font-size: 2.5rem;
+  }
+  /* Resume Page Mobile */
+  .TopNavigation {
+    height: 130px;
+  }
+  .TopNavigation::before {
+    clip-path: polygon(0 0, 100% 0, 100% 20%, 50% 100%, 0 20%);
+  }
+  .TopNavigation ul li a {
+    font-size: 0.8rem;
+  }
+  .resume-btn {
+    width: 80%;
+    font-size: 1.1rem;
+    padding: 15px;
+    text-align: center;
+  }
+  .bg-image-right {
+    width: 80%;
+    left: 10%;
+    opacity: 0.3;
+  }
+  .bg-image-left {
+    display: none;
+  }
+  /* My Projects Mobile */
+  .myProjects {
+    padding-bottom: 120px;
+  }
+  .myProjects h1 {
+    font-size: 2.5rem;
+    text-align: center;
+  }
+  .mini-projects-section h2 {
+    font-size: 2rem;
+  }
+  .mini-project-box {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+  /* Contact Me Mobile */
+  .contactMe {
+    height: auto;
+    min-height: 100vh;
+    padding-top: 80px;
+    padding-bottom: 120px;
+    justify-content: flex-start;
+  }
+  .contactMe h1 {
+    font-size: 2.5rem;
+  }
+  .contact-info {
+    width: 90%;
+    gap: 20px;
+  }
+  .contact-item {
+    font-size: 1rem;
+    flex-direction: column;
+    text-align: center;
+    background: rgba(31, 36, 45, 0.9);
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid var(--main-color);
+  }
+  .contact-bg-image,
+  .contact-bg-image-right {
+    opacity: 0.3;
+    pointer-events: none;
+  }
+  .contact-bg-image {
+    width: 50%;
+    left: -10%;
+  }
+  .contact-bg-image-right {
+    width: 60%;
+    right: -10%;
+    bottom: 50px;
+  }
+}
